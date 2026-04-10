@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "mcp__claude_ai_Supabase__list_tables",
+      "Bash(grep -E \"^dotenv$|^tsx$\")"
+    ]
+  }
+}
